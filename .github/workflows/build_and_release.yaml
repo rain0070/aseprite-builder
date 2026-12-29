@@ -50,8 +50,7 @@ jobs:
           import os
 
           platforms = {
-              "windows": "windows-latest",
-          
+              "windows": "windows-latest"
           }
           selected = {}
           if os.environ["GITHUB_EVENT_NAME"] == "workflow_dispatch":
